@@ -76,19 +76,19 @@
     "url": "https://phenosv.wglab.org",
     "icon": "https://icons.duckduckgo.com/ip3/phenosv.wglab.org.ico",
     "slug": "pheno-sv",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 244,
-    "timeDay": 69,
-    "timeWeek": 229,
-    "timeMonth": 244,
-    "timeYear": 244,
+    "status": "up",
+    "uptime": "99.87%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.87%",
+    "time": 596,
+    "timeDay": 2966,
+    "timeWeek": 933,
+    "timeMonth": 596,
+    "timeYear": 596,
     "dailyMinutesDown": {
-      "2026-12-03": 3
+      "2026-12-03": 15
     }
   },
   {
