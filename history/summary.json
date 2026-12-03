@@ -60,8 +60,8 @@
     "slug": "pub-mind",
     "status": "down",
     "uptime": "94.47%",
-    "uptimeDay": "49.78%",
-    "uptimeWeek": "92.83%",
+    "uptimeDay": "49.69%",
+    "uptimeWeek": "92.81%",
     "uptimeMonth": "94.47%",
     "uptimeYear": "94.47%",
     "time": 299,
@@ -70,7 +70,7 @@
     "timeMonth": 299,
     "timeYear": 299,
     "dailyMinutesDown": {
-      "2026-12-03": 723
+      "2026-12-03": 724
     }
   },
   {
@@ -78,19 +78,19 @@
     "url": "https://phenosv.wglab.org",
     "icon": "https://icons.duckduckgo.com/ip3/phenosv.wglab.org.ico",
     "slug": "pheno-sv",
-    "status": "down",
-    "uptime": "99.51%",
-    "uptimeDay": "95.51%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.51%",
-    "uptimeYear": "99.51%",
-    "time": 547,
-    "timeDay": 1358,
-    "timeWeek": 756,
-    "timeMonth": 547,
-    "timeYear": 547,
+    "status": "up",
+    "uptime": "99.50%",
+    "uptimeDay": "95.47%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.50%",
+    "uptimeYear": "99.50%",
+    "time": 545,
+    "timeDay": 1217,
+    "timeWeek": 736,
+    "timeMonth": 545,
+    "timeYear": 545,
     "dailyMinutesDown": {
-      "2026-12-03": 64
+      "2026-12-03": 65
     }
   },
   {
@@ -99,18 +99,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/doc2hpo.wglab.org.ico",
     "slug": "doc2-hpo",
     "status": "down",
-    "uptime": "94.47%",
-    "uptimeDay": "49.80%",
-    "uptimeWeek": "92.83%",
-    "uptimeMonth": "94.47%",
-    "uptimeYear": "94.47%",
+    "uptime": "94.46%",
+    "uptimeDay": "49.71%",
+    "uptimeWeek": "92.82%",
+    "uptimeMonth": "94.46%",
+    "uptimeYear": "94.46%",
     "time": 258,
     "timeDay": 251,
     "timeWeek": 253,
     "timeMonth": 258,
     "timeYear": 258,
     "dailyMinutesDown": {
-      "2026-12-03": 723
+      "2026-12-03": 724
     }
   },
   {
@@ -155,18 +155,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/wannovar.wglab.org.ico",
     "slug": "w-annovar",
     "status": "down",
-    "uptime": "94.43%",
-    "uptimeDay": "49.81%",
-    "uptimeWeek": "92.83%",
-    "uptimeMonth": "94.43%",
-    "uptimeYear": "94.43%",
+    "uptime": "94.42%",
+    "uptimeDay": "49.73%",
+    "uptimeWeek": "92.82%",
+    "uptimeMonth": "94.42%",
+    "uptimeYear": "94.42%",
     "time": 282,
     "timeDay": 259,
     "timeWeek": 306,
     "timeMonth": 282,
     "timeYear": 282,
     "dailyMinutesDown": {
-      "2026-12-03": 723
+      "2026-12-03": 724
     }
   },
   {
@@ -174,19 +174,19 @@
     "url": "https://phenolyzer.wglab.org",
     "icon": "https://icons.duckduckgo.com/ip3/phenolyzer.wglab.org.ico",
     "slug": "phenolyzer",
-    "status": "down",
+    "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "98.51%",
-    "uptimeWeek": "99.79%",
+    "uptimeDay": "98.44%",
+    "uptimeWeek": "99.78%",
     "uptimeMonth": "99.83%",
     "uptimeYear": "99.83%",
-    "time": 721,
-    "timeDay": 2085,
-    "timeWeek": 975,
-    "timeMonth": 721,
-    "timeYear": 721,
+    "time": 696,
+    "timeDay": 1731,
+    "timeWeek": 915,
+    "timeMonth": 696,
+    "timeYear": 696,
     "dailyMinutesDown": {
-      "2026-12-03": 22
+      "2026-12-03": 23
     }
   },
   {
