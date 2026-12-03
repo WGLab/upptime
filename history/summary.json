@@ -76,18 +76,20 @@
     "url": "https://phenosv.wglab.org",
     "icon": "https://icons.duckduckgo.com/ip3/phenosv.wglab.org.ico",
     "slug": "pheno-sv",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 244,
     "timeDay": 69,
     "timeWeek": 229,
     "timeMonth": 244,
     "timeYear": 244,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-03": 3
+    }
   },
   {
     "name": "Doc2HPO",
