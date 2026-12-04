@@ -17,8 +17,14 @@ sites:
     url: https://doc2hpo.wglab.org
   - name: Phen2Gene
     url: https://phen2gene.wglab.org
+  - name: Phencards
+    url: https://phencards.org
   - name: PDIDB
     url: https://pdidb.wglab.org
+  - name: COAD
+    url: https://coad.wglab.org
+  - name: COVID19NLP
+    url: http://covid19nlp.wglab.org
   - name: wANNOVAR
     url: https://wannovar.wglab.org
   - name: Phenolyzer
